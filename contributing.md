@@ -4,6 +4,14 @@ Please note that this project is released with a [Contributor Code of Conduct](c
 
 Thank you for your interest in contributing to the Awesome Japanese List! We're excited to collaborate with you. This list thrives on the valuable contributions from contributors like you. Here’s how you can help make the Awesome List even more awesome.
 
+## Scope: Japanese-Centric Resources Only
+
+Awesome Japanese is for resources built **specifically for learning Japanese**. The item should exist because of the Japanese language. Teaching Japanese can't just be one option on a long list of languages.
+
+Broad, multi-language learning apps and platforms are **not accepted**, even if Japanese is one of their supported languages. A general-purpose tool (such as a flashcard app, a language exchange platform, or an AI tutor covering many languages) is only considered if it has substantial Japanese-specific features or content, such as kanji stroke order, pitch accent, furigana, or a dedicated Japanese course. Explain those features in your suggestion issue.
+
+If you're unsure whether your resource fits, ask in the suggestion issue before you open a pull request.
+
 ## How to Contribute
 
 ### Suggesting New Resources
@@ -93,6 +101,7 @@ Add each item as a single list line in the form:
 
 - Open an issue first and wait for the `approved` label before submitting a pull request that adds or changes a list item.
 - Ensure your contribution is in line with the project's theme and quality standards.
+- Submit only resources made for learning Japanese. Broad, multi-language learning apps aren't accepted (see *Scope* above).
 - Keep the **description to one concise sentence, under 100 characters** — count only the visible description text (the name, link URLs, and any emoji don't count toward the limit). This is checked automatically when you open a pull request, so an over-length description will fail the Markdown lint check.
 - Provide a clear and concise description for each contribution.
 - Check your spelling and grammar.

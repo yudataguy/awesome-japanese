@@ -15,6 +15,11 @@ body:
         Pull requests that add a list item without a linked, approved issue are closed
         automatically. Please read the
         [contribution guidelines](../blob/main/contributing.md) first.
+
+        **Japanese-centric resources only.** This list is for resources made for learning
+        Japanese. Broad, multi-language learning apps won't be accepted, even if they support
+        Japanese, unless they have substantial Japanese-specific features. Name those features
+        in "Why does this belong on the list?" below.
   - type: input
     id: name
     attributes:
