@@ -356,6 +356,7 @@ The natural successor to beginner textbooks like Genki, Quartet develops all fou
   - [tanku Anime](https://github.com/DanielDcool/tankuanime) - Self-hosted player that hides subtitles until you pause; JMdict lookup, AI breakdown, Anki export :computer: :jp: :robot:.
 - Dictionary
   - [RomajiDesu](https://www.romajidesu.com) - Japanese dictionary and translator with romaji, furigana, kanji family trees and flashcards :robot:.
+  - [Gokan Dictionary](https://gokan-srs.com/dictionary/) - Learner's dictionary with JLPT and kanji-book word lists, all downloadable as Anki decks :robot:.
 - Software
   - [Kanigo](https://www.kanigo.ai) - Japanese video and sentence breakdown from YouTube, uploads, or pasted text :moneybag: :robot:.
 
