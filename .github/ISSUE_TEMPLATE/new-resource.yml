@@ -104,7 +104,9 @@ body:
       label: Self-nomination eligibility
       description: >
         Only if you're affiliated. Self-nominated items must be at least 6 months old and,
-        if paid, have at least 100 users — with proof. Link public records here (launch post,
+        if paid, have at least 100 users — with proof. You also need a meaningful GitHub
+        presence (your own projects or contributions to others'); a bot will post a summary
+        of your public GitHub activity on this issue for the maintainer to review. Link public records here (launch post,
         changelog, store listing with release date, Wayback snapshot). Don't post private
         analytics; write "Will provide privately" and a maintainer will reach out.
         See [contributing.md](../blob/main/contributing.md#eligibility-for-self-nominated-items).

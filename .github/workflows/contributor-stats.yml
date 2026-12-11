@@ -1,0 +1,70 @@
+name: Contributor stats
+
+# Supports the "meaningful GitHub presence" rule for self-nominations
+# (contributing.md). Posts a GitHub profile report on the issue so a
+# maintainer can judge it; it never labels, approves or closes anything.
+#
+#   - Automatically, when a suggestion issue is opened (or edited) with
+#     "I'm affiliated with this item" picked under *Your role*. Once per issue.
+#   - On demand, when a maintainer comments `/stats` (the issue's author) or
+#     `/stats @someone` on any issue or PR. Always posts a fresh report.
+
+on:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: contributor-stats-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    if: >-
+      (github.event_name == 'issues'
+        && contains(github.event.issue.body, 'affiliated with this item'))
+      || (github.event_name == 'issue_comment'
+        && startsWith(github.event.comment.body, '/stats')
+        && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: .github/scripts
+
+      - name: Pick the user
+        id: who
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          NUMBER: ${{ github.event.issue.number }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          COMMENT: ${{ github.event.comment.body }}
+        run: |
+          login="$AUTHOR"
+          if [ "$EVENT" = issue_comment ]; then
+            arg=$(head -n1 <<<"$COMMENT" | sed -nE 's#^/stats[[:space:]]+@?([A-Za-z0-9-]+).*#\1#p')
+            [ -n "$arg" ] && login="$arg"
+          else
+            # Automatic run: only once per issue, even if it's edited later.
+            posted=$(gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" --paginate \
+              --jq '[.[] | select(.body | startswith("<!-- contributor-stats -->"))] | length')
+            if [ "$posted" != 0 ]; then echo "Report already posted."; exit 0; fi
+          fi
+          echo "login=$login" >> "$GITHUB_OUTPUT"
+
+      - name: Post the report
+        if: steps.who.outputs.login != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ steps.who.outputs.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          node .github/scripts/contributor-stats.mjs "$LOGIN" "$GITHUB_REPOSITORY" > "$RUNNER_TEMP/report.md"
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/report.md"

@@ -46,6 +46,8 @@ Awesome Japanese is a curated list of genuinely useful Japanese-language content
 1. **At least 6 months old.** The item must have been publicly available for at least six months before the pull request is opened. Betas and soft launches count from the date the public could actually use it.
 2. **At least 100 users, if it's paid.** If the item has paid plans, in-app purchases, or freemium tiers (i.e. it carries the `:moneybag:` emoji), it must have at least 100 users (registered accounts, active subscribers, or paying customers — any honest measure is fine).
 
+**You also need a meaningful GitHub presence.** Before a self-nominated item is approved, a maintainer looks at the GitHub account that opened the suggestion issue: how long it has existed, its own public projects, and its contributions to other people's projects. An account created mainly to promote its own product won't qualify, however good the product is. There is no fixed threshold; the maintainer decides, and that decision is final. When you open a suggestion issue as an affiliated submitter, a bot posts a summary of your public GitHub activity on the issue to help with this review. This requirement applies only to self-nominations. Anyone can still suggest a resource they have no connection to.
+
 **Proof is required.** Tick the boxes under *Self-Nomination Eligibility* in the pull request template and attach evidence. Either kind is accepted:
 
 - **Public records** — for example a dated launch post, changelog, blog announcement, App Store or Google Play listing showing the release date, Wayback Machine snapshot, public download or review counts, or a press mention.
@@ -106,7 +108,7 @@ Add each item as a single list line in the form:
 - Provide a clear and concise description for each contribution.
 - Check your spelling and grammar.
 - Please disclose any affiliation if you own or are connected to the resource, so we can note it for transparency (see *Nominating Your Own App or Resource* above).
-- Self-nominated items must be at least 6 months old and, if paid, have at least 100 users, with proof (see *Eligibility for Self-Nominated Items* above).
+- Self-nominated items must be at least 6 months old and, if paid, have at least 100 users, with proof, and the submitter needs a meaningful GitHub presence (see *Eligibility for Self-Nominated Items* above).
 - New generative AI (`:robot:`) items go in the AI section for a 3 to 6 month probation. Moving one to its intended section afterwards takes a separate, approved issue and pull request (see *Generative AI Probation* above).
 - Read **Editorial Independence** below before submitting an item you're connected to.
 
