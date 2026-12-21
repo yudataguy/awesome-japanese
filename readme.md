@@ -179,7 +179,7 @@ The natural successor to beginner textbooks like Genki, Quartet develops all fou
 - [Japanese Number Converter](https://japanesenumberconverter.com) - Convert numbers between kanji, hiragana, and romaji.
 - [SakeSaySo](https://sakesayso.com/) - Japanese-English dictionary app with SRS flashcards, daily news translations, and offline support :iphone:.
 - [hifumi](https://vitto4.github.io/hifumi/) - A flashcards companion app tailored for Minna no Nihongo Shokyū I & II textbooks ([sources](https://github.com/vitto4/hifumi)) :iphone: :computer:.
-- [Pokelingo](https://pokelingo.io/en/riddle/?lang=ja) - Daily puzzle: read a Pokédex entry in Japanese and guess the Pokémon; all 1,025 names in katakana :iphone: :baby:.
+- [Pokelingo](https://pokelingo.com/ja/riddle/) - Daily puzzle: read a Pokédex entry in Japanese and guess the Pokémon; all 1,025 names in katakana :iphone: :baby:.
 - [WordMeadow](https://wordmeadow.app/learn/japanese/from/english/themes) - Visual Japanese vocabulary theme cards grouped by everyday topics :computer: :baby:.
 - [Ayatoki](https://ayatokigame.com/en/) - Daily Wordle-style vocabulary puzzle in rōmaji; shows kanji and meaning, JLPT N4–N1 :computer:.
   
