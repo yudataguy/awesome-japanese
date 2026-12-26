@@ -145,7 +145,7 @@ The natural successor to beginner textbooks like Genki, Quartet develops all fou
   - [Kana - Hiragana and Katakana](https://apps.apple.com/us/app/kana-hiragana-and-katakana/id1454200955) - iOS app to read, write, and drill hiragana and katakana with quizzes :iphone:.
   - [Kakugo](https://play.google.com/store/apps/details?id=org.kaqui) - Android hiragana, katakana and kanji learning app :iphone:.
   - [Kanji Dojo](https://play.google.com/store/apps/details?id=ua.syt0r.kanji) - Android application for practicing writing Japanese characters :iphone:.
-  - [Kanaren](https://kanaren.app) - Free, ad-free hiragana and katakana typing/quiz trainer using the Leitner system, with audio/PDF charts, offline PWA support and 10 languages :computer: :iphone:.
+  - [Kanaren](https://kanaren.app) - Free hiragana and katakana Leitner quiz with audio/PDF charts and offline PWA support :computer: :iphone:.
 - Anki Deck
   - [Hiragana + Katakana w/ Audio & Stroke Order](https://ankiweb.net/shared/info/1632090287) - :card_index:.
 
